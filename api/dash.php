@@ -31,9 +31,9 @@ const STALE_START_MS  = 120000;  // an interrupted paid start is resumed after t
 
 // ---- settings (Phase 2 makes these admin-editable) ----
 const DASH_MONEY     = false;    // Phase 1: all contests are free. Phase 2 flips this on.
-const DASH_MATCHES   = 21;
-const DASH_MIN       = 10;
-const DASH_MAX       = 21;
+const DASH_MATCHES   = 12;       // RogerATC: best score/survival over 12 games (client spec)
+const DASH_MIN       = 10;       // at least 10 players to start
+const DASH_MAX       = 21;       // up to 21 players
 const DASH_LOBBY_MIN = 30;       // lobby timeout (minutes)
 const DASH_FLIGHT_MS = 25000;    // short dash flight (~25s)
 const DASH_ENTRY_CENTS   = 2500; // $25 (Phase 2)

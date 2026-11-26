@@ -505,7 +505,7 @@
       dashShowResult(dashCode); return;                   // finished / all flights played
     }
     dashFlight = flight;
-    dashOverlay('FLIGHT', flight.match_no, 'of ' + (s ? s.matches : 21));
+    dashOverlay('FLIGHT', flight.match_no, 'of ' + (s ? s.matches : 12));
     setTimeout(() => { hide($('dashPreview')); dashLaunchFlight(flight); }, DASH_PREVIEW_MS);
   }
   function updateDashBanner(s) {

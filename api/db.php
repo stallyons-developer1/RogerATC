@@ -83,7 +83,7 @@ function db() {
     status          TEXT NOT NULL DEFAULT "lobby",   -- lobby|starting|running|finished|cancelled
     entry_fee_cents INTEGER NOT NULL DEFAULT 0,       -- 0 = free (Phase 1 / Breeze): no fee, no prizes
     prizes_cents    TEXT NOT NULL DEFAULT "[]",       -- JSON [1st,2nd,3rd]
-    matches         INTEGER NOT NULL DEFAULT 21,
+    matches         INTEGER NOT NULL DEFAULT 12,
     min_players     INTEGER NOT NULL DEFAULT 10,
     max_players     INTEGER NOT NULL DEFAULT 21,
     time_limit_ms   INTEGER NOT NULL DEFAULT 25000,   -- per-flight clock (short dash flights)
